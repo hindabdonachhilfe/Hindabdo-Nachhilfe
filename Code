@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hind Abdo Nachhilfe</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+        color: #333;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #4CAF50;
+        color: white;
+        padding: 15px 20px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+        font-size: 1.3em;
+    }
+
+    .logo div {
+        background-color: white;
+        color: #4CAF50;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 10px;
+        font-size: 1.2em;
+    }
+
+    .menu-toggle {
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 25px;
+        height: 20px;
+    }
+
+    .menu-toggle div {
+        height: 3px;
+        background-color: white;
+        border-radius: 2px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        background-color: #4CAF50;
+        position: absolute;
+        right: 20px;
+        top: 60px;
+        border-radius: 5px;
+        overflow: hidden;
+    }
+
+    nav a {
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-bottom: 1px solid #45a049;
+    }
+
+    nav a:last-child {
+        border-bottom: none;
+    }
+
+    nav a:hover {
+        background-color: #45a049;
+    }
+
+    section {
+        max-width: 900px;
+        margin: 30px auto;
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #4CAF50;
+    }
+
+    .card {
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+    .services {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    ul {
+        margin: 10px 0 0 20px;
+    }
+
+    form input, form textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    form button {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    form button:hover {
+        background-color: #45a049;
+    }
+
+    footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 30px;
+    }
+
+    @media(min-width: 768px) {
+        nav {
+            display: flex !important;
+            flex-direction: row;
+            position: static;
+            background-color: transparent;
+        }
+
+        nav a {
+            border: none;
+            padding: 0 15px;
+        }
+
+        .menu-toggle {
+            display: none;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div>HA</div> Hind Abdo Nachhilfe
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <nav id="nav-menu">
+        <a href="#about">Homepage</a>
+        <a href="#pricing">Preise</a>
+        <a href="#subjects">Fächer & Themen</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>Willkommen bei Hind Abdo Nachhilfe</h2>
+    <p>Wir bieten Nachhilfe in <strong>Mathe, Deutsch und Englisch</strong> für Schüler aller Altersstufen. Außerdem unterrichten wir Deutsch für Menschen, die neu in Deutschland sind.</p>
+    <p>Unser Unterricht findet <strong>online</strong> statt und wir gehen <strong>individuell auf jeden Schüler</strong> ein, damit jeder optimal lernen kann.</p>
+    <div class="card">
+        <p><strong>Telefon:</strong> +49 178 8133896</p>
+        <p><strong>E-Mail:</strong> Hindabdo.nachhilfe@gmail.com</p>
+    </div>
+</section>
+
+<section id="pricing">
+    <h2>Preise</h2>
+    <div class="card">
+        <p>Unser Unterricht kostet ca. <strong>150–200€ pro Monat</strong> für 2 Stunden pro Woche. Flexible Pakete sind auf Anfrage möglich.</p>
+    </div>
+</section>
+
+<section id="subjects">
+    <h2>Fächer & Themen</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Mathematik</h3>
+            <ul>
+                <li>Schulstoff der Klassen 5–12</li>
+                <li>Klausur- und Abiturvorbereitung</li>
+                <li>Algebra, Geometrie, Analysis</li>
+                <li>Individuelle Übungsaufgaben</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Deutsch</h3>
+            <ul>
+                <li>Grammatik & Rechtschreibung</li>
+                <li>Aufsatz- und Textanalyse</li>
+                <li>Klausur- und Testvorbereitung</li>
+                <li>Deutsch als Fremdsprache für Neuankömmlinge</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Englisch</h3>
+            <ul>
+                <li>Schulstoff der Klassen 5–12</li>
+                <li>Grammatik und Vokabeltraining</li>
+                <li>Klausur- und Testvorbereitung</li>
+                <li>Konversation und Schreibübungen</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Kontaktformular</h2>
+    <p>Schreiben Sie uns eine Nachricht, um einen Termin zu vereinbaren:</p>
+    <form action="https://formsubmit.co/Hindabdo.nachhilfe@gmail.com" method="POST">
+        <input type="text" name="name" placeholder="Ihr Name" required>
+        <input type="email" name="email" placeholder="Ihre E-Mail" required>
+        <textarea name="message" placeholder="Ihre Nachricht" rows="5" required></textarea>
+        <button type="submit">Absenden</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Hind Abdo Nachhilfe. Alle Rechte vorbehalten.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('nav-menu');
+    if(menu.style.display === 'flex') {
+        menu.style.display = 'none';
+    } else {
+        menu.style.display = 'flex';
+    }
+}
+</script>
+
+</body>
+</html>
